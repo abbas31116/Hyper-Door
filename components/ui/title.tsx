@@ -16,7 +16,7 @@ const CustomText = React.forwardRef<HTMLInputElement, IText>(
         {icon && icon}
         <p
           className={cn(
-            "text-sm font-light text-right leading-6 whitespace-pre-line",
+            "text-sm  font-light text-right leading-6 whitespace-pre-line",
             className
           )}
           {...props}
